@@ -1,0 +1,6 @@
+{
+  "name": "MARKET ALSULTAN",
+  "description": "Market Alsultan (ماركت السلطان) - Premium Syrian E-Grocery Store for fresh fruits, vegetables, dairy, bakery & daily staples with delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

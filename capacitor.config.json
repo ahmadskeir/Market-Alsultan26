@@ -1,0 +1,13 @@
+{
+  "appId": "com.alsultan.market",
+  "appName": "ماركت السلطان - Market Alsultan",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}
